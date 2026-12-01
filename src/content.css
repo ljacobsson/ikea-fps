@@ -1,0 +1,66 @@
+.ikea-fps-enter {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 22px 12px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: #0058a3;
+  color: #fff;
+  font: 400 14px/1.2 'Noto IKEA', 'Noto Sans', Verdana, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 30, 70, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  animation: ikea-fps-pop 0.4s ease-out;
+}
+.ikea-fps-enter:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 30, 70, 0.45);
+}
+.ikea-fps-enter:focus-visible {
+  outline: 3px solid #ffdb00;
+  outline-offset: 3px;
+}
+.ikea-fps-enter__icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffdb00;
+  color: #0058a3;
+}
+.ikea-fps-enter__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ikea-fps-enter__text strong {
+  font-weight: 700;
+  font-size: 15px;
+}
+.ikea-fps-enter__text small {
+  font-size: 12px;
+  opacity: 0.85;
+}
+@keyframes ikea-fps-pop {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+}
+
+.ikea-fps-frame {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  border: 0;
+  z-index: 2147483647;
+  background: #10161f;
+}

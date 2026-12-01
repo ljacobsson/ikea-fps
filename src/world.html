@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <title>IKEA Varuhuset 3D</title>
+    <link rel="stylesheet" href="world.css" />
+  </head>
+  <body>
+    <div id="viewport"></div>
+
+    <div id="hud" hidden>
+      <div class="hud-dept">
+        <div class="hud-dept__path" id="dept-path"></div>
+        <div class="hud-dept__name" id="dept-name"></div>
+        <div class="hud-dept__count" id="dept-count"></div>
+      </div>
+      <canvas id="minimap" width="220" height="220"></canvas>
+      <div id="crosshair"></div>
+      <div id="zoom"></div>
+      <div id="door-hint" hidden></div>
+      <div id="product-card" hidden>
+        <div class="pc__name" id="pc-name"></div>
+        <div class="pc__type" id="pc-type"></div>
+        <div class="pc__price" id="pc-price"></div>
+        <div class="pc__meta" id="pc-meta"></div>
+        <div class="pc__action"><kbd>E</kbd> <span id="pc-action"></span></div>
+      </div>
+      <div id="stream-status"></div>
+      <div id="help"></div>
+    </div>
+
+    <div id="start" class="screen">
+      <div class="screen__card">
+        <div class="brand"><span class="brand__logo">IKEA</span><span class="brand__sub">Varuhuset 3D</span></div>
+        <div class="screen__dept" id="start-dept"></div>
+        <div class="progress"><div class="progress__bar" id="start-progress"></div></div>
+        <div class="screen__status" id="start-status"></div>
+        <button id="start-button" class="btn btn--primary" disabled></button>
+        <div class="screen__help" id="start-help"></div>
+      </div>
+    </div>
+
+    <div id="pause" class="screen" hidden>
+      <div class="screen__card">
+        <div class="brand"><span class="brand__logo">IKEA</span><span class="brand__sub">Varuhuset 3D</span></div>
+        <div class="screen__dept" id="pause-dept"></div>
+        <button id="resume-button" class="btn btn--primary"></button>
+        <button id="site-button" class="btn"></button>
+        <button id="leave-button" class="btn"></button>
+        <div class="screen__help" id="pause-help"></div>
+      </div>
+    </div>
+
+    <div id="fade"><div id="fade-text"></div></div>
+
+    <button id="close-button" title="Esc">✕</button>
+
+    <script src="world.js"></script>
+  </body>
+</html>

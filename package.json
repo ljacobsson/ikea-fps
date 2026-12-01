@@ -1,0 +1,19 @@
+{
+  "name": "ikea-fps",
+  "version": "1.0.0",
+  "description": "Chrome extension: walk IKEA category listings as a first-person 3D warehouse",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^25.14.0"
+  },
+  "private": true
+}
