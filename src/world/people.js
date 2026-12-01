@@ -201,7 +201,7 @@ export class Crowd {
         this.say(p, pick(this.rand, this.s.sorry));
       } else if (p.kind === 'staff' && pd < 2.6 && this.time - p.lastGreet > 25) {
         p.lastGreet = this.time;
-        this.say(p, pick(this.rand, this.s.hej));
+        this.say(p, pick(this.rand, this.s.greetings));
       }
       if (pd < 0.45) {
         const away = p.pos.clone().sub(ppos).normalize();

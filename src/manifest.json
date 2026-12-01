@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "IKEA Varuhuset 3D",
+  "name": "IKEA Store 3D",
   "version": "1.0.0",
   "description": "Walk through any IKEA product category as a first-person 3D warehouse, using IKEA's own 3D models.",
   "icons": {

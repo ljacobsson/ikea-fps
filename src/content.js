@@ -80,8 +80,6 @@
 
   // --- Button ------------------------------------------------------------------
 
-  const isSwedish = () => /^\/se\/sv\//.test(location.pathname);
-
   function ensureButton() {
     const info = pageInfo();
     if (!info || frame) {
@@ -98,8 +96,8 @@
         <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2 2 7v10l10 5 10-5V7L12 2zm0 2.2L19.8 8 12 11.8 4.2 8 12 4.2zM4 9.6l7 3.5v6.7l-7-3.5V9.6zm9 10.2v-6.7l7-3.5v6.7l-7 3.5z"/></svg>
       </span>
       <span class="ikea-fps-enter__text">
-        <strong>${isSwedish() ? 'Gå in i varuhuset' : 'Enter the store'}</strong>
-        <small>${isSwedish() ? 'Visa kategorin i 3D' : 'Walk this category in 3D'}</small>
+        <strong>Enter the store</strong>
+        <small>Walk this category in 3D</small>
       </span>`;
     button.addEventListener('click', openWorld);
     document.body.appendChild(button);

@@ -1,14 +1,14 @@
-# IKEA Varuhuset 3D
+# IKEA Store 3D
 
-A Chrome extension that adds an **"Gå in i varuhuset"** button to IKEA category pages
-(e.g. <https://www.ikea.com/se/sv/cat/byraar-hurtsar-st004/>) and lets you walk the
+A Chrome extension that adds an **"Enter the store"** button to IKEA category pages
+(e.g. <https://www.ikea.com/gb/en/cat/chest-of-drawers-drawer-units-st004/>) and lets you walk the
 category as a first-person IKEA showroom, built from IKEA's own 3D models.
 
 - Every article in the category that has a 3D model is placed in room settings along a
   winding showroom path. The hall is generated per category and sized to the number of items.
 - Shelf tags show price and the self-serve pickup location; look at a product and press
   <kbd>E</kbd> to open its product page.
-- Doors and "Genväg" shortcuts lead to real neighbouring departments (sub-categories,
+- Doors and "Shortcut" signs lead to real neighbouring departments (sub-categories,
   siblings, top-level departments) from IKEA's category tree.
 - Other shoppers browse, carry yellow bags, push trolleys and say sorry when you bump into them.
 

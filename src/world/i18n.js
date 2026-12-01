@@ -1,40 +1,4 @@
 const STRINGS = {
-  sv: {
-    allDepartments: 'Alla avdelningar',
-    items: (n) => `${n} artiklar i 3D`,
-    showing: (n, total) => `${n} av ${total} artiklar finns i 3D`,
-    connecting: 'Ansluter till IKEA…',
-    loadingProducts: 'Hämtar sortimentet…',
-    checkingStock: (done, total) => `Letar 3D-modeller i lagret… ${done}/${total}`,
-    building: 'Bygger upp avdelningen…',
-    start: 'Gå in i varuhuset',
-    resume: 'Fortsätt handla',
-    showOnSite: 'Visa avdelningen på IKEA.se',
-    leave: 'Lämna varuhuset',
-    paused: 'Pausat',
-    help: '<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> gå · <kbd>Shift</kbd> spring · mus titta · scroll zooma · <kbd>E</kbd> öppna produkt · <kbd>M</kbd> ljud · <kbd>Esc</kbd> paus',
-    openProduct: 'Öppna produktsidan',
-    loadingModel: 'Hämtar 3D-modell…',
-    aisle: 'Gång',
-    bin: 'Plats',
-    pickup: 'Självbetjäning',
-    article: 'Art.nr',
-    rating: (r, n) => `★ ${r.toFixed(1)} (${n})`,
-    goTo: 'Till',
-    backTo: 'Tillbaka till',
-    entering: (name) => `Du går till ${name}…`,
-    streaming: ({ loaded, total, visible }) => `3D-modeller: ${loaded}/${total} laddade · ${visible} i bild`,
-    sorry: ['Förlåt!', 'Oj, ursäkta!', 'Hoppsan!', 'Ursäkta mig', 'Akta!'],
-    hej: ['Hej hej!', 'Tjena!', 'Hej!'],
-    exit: 'Utgång',
-    pencils: 'Pennor & måttband',
-    shortcut: 'Genväg',
-    map: 'Härifrån når du',
-    bags: 'Gula kassar',
-    welcome: 'Välkommen till',
-    noProducts: 'Här finns inga artiklar – välj en avdelning',
-    error: 'Något gick fel',
-  },
   en: {
     allDepartments: 'All departments',
     items: (n) => `${n} items in 3D`,
@@ -61,7 +25,7 @@ const STRINGS = {
     entering: (name) => `Heading to ${name}…`,
     streaming: ({ loaded, total, visible }) => `3D models: ${loaded}/${total} loaded · ${visible} in view`,
     sorry: ['Sorry!', 'Oops, excuse me!', 'Whoops!', 'Pardon me', 'Watch it!'],
-    hej: ['Hej hej!', 'Hi!', 'Hello!'],
+    greetings: ['Hi there!', 'Hi!', 'Hello!'],
     exit: 'Exit',
     pencils: 'Pencils & tape measures',
     shortcut: 'Shortcut',
@@ -73,6 +37,6 @@ const STRINGS = {
   },
 };
 
-export function strings(lc) {
-  return STRINGS[lc] ?? STRINGS.en;
+export function strings() {
+  return STRINGS.en;
 }

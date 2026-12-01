@@ -10,7 +10,7 @@ import puppeteer from 'puppeteer-core';
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
 const out = path.join(root, 'test-output');
-const url = process.argv[2] ?? 'https://www.ikea.com/se/sv/cat/byraar-hurtsar-st004/';
+const url = process.argv[2] ?? 'https://www.ikea.com/gb/en/cat/chest-of-drawers-drawer-units-st004/';
 fs.mkdirSync(out, { recursive: true });
 
 function findChrome() {

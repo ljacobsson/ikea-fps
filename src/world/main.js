@@ -19,10 +19,9 @@ const MAX_PRODUCTS = 240;
 const SHADOW_EXTENT = 26;
 
 const params = new URLSearchParams(location.hash.slice(1));
-const ru = params.get('ru') ?? 'se';
-const lc = params.get('lc') ?? 'sv';
-const s = strings(lc);
-document.documentElement.lang = lc;
+const ru = params.get('ru') ?? 'gb';
+const lc = params.get('lc') ?? 'en';
+const s = strings();
 const hud = new Hud(s);
 
 // --- Renderer & scene ------------------------------------------------------------
