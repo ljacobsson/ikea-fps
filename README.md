@@ -1,5 +1,7 @@
 # IKEA Store 3D
 
+[![Walking through the generated IKEA store (click to play the video)](docs/demo.jpg)](docs/demo.mp4)
+
 A Chrome extension that adds an **"Enter the store"** button to IKEA category pages
 (e.g. <https://www.ikea.com/gb/en/cat/chest-of-drawers-drawer-units-st004/>) and lets you walk the
 category as a first-person IKEA showroom, built from IKEA's own 3D models.
